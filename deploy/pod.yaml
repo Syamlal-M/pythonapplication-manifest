@@ -5,6 +5,6 @@ metadata:
 spec:
   containers:
   - name: todo-app
-    image: shyam1239/cicd:v31
+    image: shyam1239/cicd:v32
     ports:
     - containerPort: 8000
