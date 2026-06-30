@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
       - name: todo
-        image: shyam1239/cicd:v29
+        image: shyam1239/cicd:v35
         ports:
         - containerPort: 8000
